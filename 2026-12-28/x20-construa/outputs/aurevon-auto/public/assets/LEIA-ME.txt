@@ -1,0 +1,2 @@
+Coloque aqui as imagens oficiais autorizadas pela AUREVON.
+Configure os caminhos em commercial.json, por exemplo /assets/captura.webp.
